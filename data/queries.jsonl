@@ -1,0 +1,10 @@
+{"query_id": "q01", "text": "买了衣服尺码不合适可以换吗", "relevant_docs": {"d04": 3, "d01": 1}, "category": "退换货"}
+{"query_id": "q02", "text": "退款多久能到账", "relevant_docs": {"d02": 3, "d12": 1}, "category": "退款"}
+{"query_id": "q03", "text": "怎么查快递到哪了", "relevant_docs": {"d03": 3}, "category": "物流"}
+{"query_id": "q04", "text": "发票怎么开", "relevant_docs": {"d05": 3}, "category": "发票"}
+{"query_id": "q05", "text": "冰箱压缩机坏了保修几年", "relevant_docs": {"d06": 3, "d11": 2}, "category": "保修"}
+{"query_id": "q06", "text": "退款之后优惠券会退回来吗", "relevant_docs": {"d07": 3, "d02": 1}, "category": "优惠券"}
+{"query_id": "q07", "text": "满多少包邮", "relevant_docs": {"d08": 3, "d10": 1}, "category": "运费"}
+{"query_id": "q08", "text": "收到的商品有破损怎么办", "relevant_docs": {"d11": 3, "d04": 1, "d01": 1}, "category": "质量问题"}
+{"query_id": "q09", "text": "还没发货的订单能取消吗", "relevant_docs": {"d12": 3, "d02": 2}, "category": "订单"}
+{"query_id": "q10", "text": "人工客服电话号码是多少", "relevant_docs": {"d09": 3}, "category": "客服"}
